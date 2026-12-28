@@ -1,10 +1,6 @@
 ---
 name: memory-context-persistence
-description: >-
-  Maintains cross-session and multi-conversation continuity via planning-with-files,
-  .agent/SHARED_LOG.md, persistent memory ledgers, and isolation of untrusted data.
-  Use when handing off long-running tasks, coordinating multiple conversations,
-  compacting context, or persisting project memory.
+description: Maintains cross-session and multi-conversation continuity via .agent/state.md, .agent/SHARED_LOG.md, and LESSONS.md. Use when handing off or compacting.
 license: MIT
 compatibility: Multi-session and multi-conversation agent workspaces using .agent/state.md, .agent/SHARED_LOG.md, and LESSONS.md
 metadata:
